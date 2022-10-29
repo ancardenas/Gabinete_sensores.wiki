@@ -113,8 +113,11 @@ En la siguiente sección se presenta información del trabajo desarrollado por c
 <p>Ahora se presenta la caja de protección de la PCB, con las siguientes dimensiones:</p>
 <p>100[mm]x100[mm]x22[mm]. (AnchoxLargoxAlto)</p>
 <p>La caja contará con 2 orificios laterales (señalados con el color blanco), el primero de 80[mm]*18[mm] (Alimentación + señales de control a otras placas) y el segundo de  70[mm]*18[mm] (Sensores + Programación).</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7f7e400a-52fe-40f9-86d7-5f93584738a0/caja.png" alt="caja.PNG"></p>
-<p><a href="https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8"><a href="https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8">https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8</a></a></p>
+
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198855947-442dee13-045b-418a-bf8e-f217ad780338.png" alt="flujo.PNG"></p>
+<p><a href="https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8"> Link del tinkerkad: (Click aquí)</a></p>
+
 <h1>System On Chip</h1>
 <hr>
 <p>El siguiente diagrama representa los diferentes periféricos de la SP32 que serán usados para el desarrollo de nuestra solución (el diagrama incluye parcialmente el hardware usado para todo el sistema, puesto que el énfasis del grupo radica inicialmente en el sensado de variables ambientales):</p>
