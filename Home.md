@@ -128,11 +128,10 @@ En la siguiente sección se presenta información del trabajo desarrollado por c
 <h1>Tiempos de Activación de Sensores</h1>
 <hr>
 <p>En la siguiente tabla se muestra un diagrama de Gantt en el cual se muestra detalladamente el ciclo del sistema y las actividades que se realizan en cada parte del ciclo, así como su tiempo de muestre incluido entre paréntesis en la descripción de cada actividad).</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/63101888-ee26-4047-8e53-40018906fbeb/timepos.png" alt="timepos.PNG"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856146-37d539af-2166-434f-a7b0-8ff4e8d382ec.png" alt="timepos.PNG"></p>
 <h1>Potencia</h1>
 <p>Potencia total consumida: 2604 [mW]</p>
 <p>En la siguiente tabla se muestra los datos detallados de la potencia requerida para el subsistema.</p>
-
 
 Periférico | Corriente (mA) | Voltaje (V) | Potencia (mW)
 -- | -- | -- | --
