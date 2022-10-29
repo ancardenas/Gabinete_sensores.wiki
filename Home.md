@@ -90,7 +90,7 @@ Presentación de prezi:
 <html>
 <body>
 <!--StartFragment--><h1>Grupo de Sensores</h1>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/320525bd-f87a-49de-84e7-279733bfb26c/sen.png" alt="sen.PNG"></p>
+
 <h1>Introducción</h1>
 <p>El grupo de sensores ambientales esta encargado del diseño y fabricación de la placa principal (PCB #1), es por tanto que el presente documento muestra una interacción completa con el resto de equipos.  A lo largo del texto se explican con detalle los diferentes sensores a usar con sus respectivos especificaciones técnicas y eléctricas.</p>
 <p>Adicionalmente se explica en un diagrama de flujo como los diferentes sensores van gobernando el funcionamiento de todo el sistema y como la unidad central de procesamiento a través del tiempo va tomando decisiones con el fin de habilitar o deshabilitar procesos en el resto de las de placas.</p>
@@ -98,10 +98,14 @@ Presentación de prezi:
 <hr>
 <p>En el siguiente diagrama se muestra a detalle el flujo lógico de operaciones e instrucciones que desarrolla en sistema en general. Por medio de distintos colores se representa cada subsistema del gabinete que se describen más claramente en la parte superior izquierda.</p>
 <p>Como podemos notar el sistema requiere de un pequeño proceso de configuración e instalación del gabinete previo a su funcionamiento autónomo en el cual debe ubicar la planta, el sensor de humedad de suelo y además ingresar la configuración inicial del ambiente (la información más detallada de este paso se presenta en el manual de usuario), una vez se acaba este proceso lo ideal es que el usuario mantenga la puerta cerrada para que le sistema sea controlable, puesto que como se logra ver en el diagrama una vez se detecte que la puerta está abierta el sistema se detiene mediante una interrupción (a excepción del ciclo lumínico) en la cual solo se le notifica al usuario por medio de la interfaz de usuario que se debe cerrar la puerta para que el sistema funcione normalmente.</p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198855325-a27922b6-c507-4260-8098-660a699f558e.png" alt="flujo.PNG"></p>
+<p><a href="https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1"> Link del drawio: (Click aquí)</a></p>
+
 <p>Una vez el sistema se asegure de que la puerta está cerrada el sistema continua con su ciclo habitual. Cada 24 horas la cámara hará el reconocimiento visual en el cual obtendrá una serie de datos a partir de los colores y aspecto general de la planta con los cuales se hará un diagnóstico del estado de la planta y con ello se determinará la insuficiencia de algunos minerales y nutrientes que necesite la planta, en caso tal de necesitar dicho nutrientes se enviaran dichas señales al subsistema de riego, el cual tendrá integrado distintos fertilizantes líquidos los cuales se incluirán en el tanque de riego del sistema. Por otro lado el nivel del agua requerido para cada riego se determina a partir del sensor de humedad del suelo el cual enviará información al subsistema de riego para determinar la cantidad de agua por cada riego. Cuando se inicia el proceso de riego este subsistema será retroalimentado con los datos de un sensor ultrasonido que estará midiendo el nivel de agua en el tanque principal de agua.</p>
 <p>Por otro lado si ya pasaron las 11:00 horas del día empezara otro pequeño ciclo de cada 30 minutos que estará midiendo constantemente la temperatura y humedad del aire, una vez obtenido estos datos se registran y envían a la interfaz para que el usuario pueda llevar un registro que estas variables, seguido de esto se procede a activar el subsistema de ventilación que estará compuesto por dos ventiladores y una resistencia térmica con las cuales se busca controlar y regular el ambiente teniendo en cuenta la configuración dada por el usuario.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/75d6271b-3d7b-4d0d-a9ea-086a00fa9728/Diagrama_Flujo-Diagrama_General.drawio.png" alt="Diagrama Flujo-Diagrama General.drawio.png"></p>
-<p><a href="https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1"><a href="https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1">https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1</a></a></p>
+
+
 <h1>Ubicación de la placa en el gabinete</h1>
 <p>A continuación se muestra la ubicación de la placa con su correspondiente caja de protección entre las paredes del gabinete.</p>
 <p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a1c805fc-73c9-4187-9687-87440c531731/ubicacion_de_la_placa.png" alt="ubicacion de la placa.PNG"></p>
