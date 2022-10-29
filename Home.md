@@ -80,7 +80,7 @@ Link del drawio:[https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1](h
 
 En la siguiente sección se presenta información del trabajo desarrollado por cada subgrupo y su aporte al producto final.
 
-## Diagrama de flujo interactivo:[[Diagrama de flujo](https://prezi.com/view/4d9pep3KKW4OjUml6vt5/)]
+## Diagrama de flujo interactivo: [[Diagrama de flujo](https://prezi.com/view/4d9pep3KKW4OjUml6vt5/)]
 ## Manual de usuario: [[Manual de usuario](https://www.notion.so/Manual-de-usuario-3a8f7d40c86f41afb9b18857a9a5306c)]
 ## Otros grupos: [[Teams](https://www.notion.so/2ee2490e79494423be8359d6bdf6a2ad)]
 
@@ -105,8 +105,10 @@ En la siguiente sección se presenta información del trabajo desarrollado por c
 
 <h1>Ubicación de la placa en el gabinete</h1>
 <p>A continuación se muestra la ubicación de la placa con su correspondiente caja de protección entre las paredes del gabinete.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a1c805fc-73c9-4187-9687-87440c531731/ubicacion_de_la_placa.png" alt="ubicacion de la placa.PNG"></p>
-<p><a href="https://www.tinkercad.com/things/cttwaSxydF5-tremendous-elzing/edit?sharecode=U4ZYGnbRZeJ7xzlDoMFKzkQm_rfIW2C9nGhcFig4zmA"><a href="https://www.tinkercad.com/things/cttwaSxydF5-tremendous-elzing/edit?sharecode=U4ZYGnbRZeJ7xzlDoMFKzkQm_rfIW2C9nGhcFig4zmA">https://www.tinkercad.com/things/cttwaSxydF5-tremendous-elzing/edit?sharecode=U4ZYGnbRZeJ7xzlDoMFKzkQm_rfIW2C9nGhcFig4zmA</a></a></p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198855850-3013fd5c-639e-42cd-9b38-4f38974f9256.png" alt="ubi.PNG"></p>
+<p><a href="https://www.tinkercad.com/things/cttwaSxydF5-tremendous-elzing/edit?sharecode=U4ZYGnbRZeJ7xzlDoMFKzkQm_rfIW2C9nGhcFig4zmA"> Link del tinkerkad: (Click aquí)</a></p>
+
 <h1>Caja de protección</h1>
 <p>Ahora se presenta la caja de protección de la PCB, con las siguientes dimensiones:</p>
 <p>100[mm]x100[mm]x22[mm]. (AnchoxLargoxAlto)</p>
