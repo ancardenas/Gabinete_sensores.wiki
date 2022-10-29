@@ -182,8 +182,7 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <li>Dimensiones: 32 mm x 14 mm x 7 mm.</li>
 </ul>
 <h3>2.3  Ubicación del sensor en el gabinete</h3>
-<p><img src="https://user-images.githubusercontent.com/43111878/198856550-0b93f5dc-b88e-4b94-94eb-58bcd7ac7063.png"></p>
-
+<p><img src="https://user-images.githubusercontent.com/43111878/198856613-24b83034-1963-4572-ba6e-e39bce7bd7f8.png"></p>
 <h2>3. Sensor de nivel de agua (Ultrasonido - HC-SR04):</h2>
 <p><img src="https://user-images.githubusercontent.com/43111878/198856534-b0320e19-fef1-44a7-a582-ad4714ba0161.jpg"</p>
 <h3>2.1 ¿Cómo funciona?</h3>
@@ -204,7 +203,7 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <li>Tiempo mínimo de espera entre una medida y el inicio de otra 20ms (recomendable 50ms) [4]</li>
 </ul>
 <h3>2.3  Ubicación del sensor en el gabinete</h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cf347d33-dc79-4dfd-8a04-a2e7d3afaa0d/sensor_ultrasonido.png" alt="sensor ultrasonido.PNG"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856550-0b93f5dc-b88e-4b94-94eb-58bcd7ac7063.png"></p>
 <h2>4. Sensor de puerta abierta (Switch Contact):</h2>
 <h3>2.1 ¿Cómo funciona?</h3>
 <p>Su función es responder en el momento que la puerta sea abierta con el fin de poder monitorizar el tiempo que esta, permanece en este estado, y dar los avisos cuando la puerta dure demasiado tiempo abierta.</p>
