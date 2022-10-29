@@ -144,8 +144,11 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <h1>Descripción de Sensores</h1>
 <h2>1. Sensor de temperatura y humedad (DHT11):</h2>
 <h3>2.1 ¿Cómo funciona?</h3>
-<p>El sensor de humedad cuenta con dos microsensores calibrados en función de la humedad relativa del área o la zona. Las magnitudes medidas por el sensor de humedad se transforman en una señal eléctrica normalizada, cuya intensidad suele estar comprendida entre 4 y 20 mA. Un material semiconductor es el encargado de determinar con precisión los valores de humedad y temperatura que se corresponden con la señal emitida [2].</p>
-<p><a href="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d425157-4b1a-4fe9-a43f-70590229160e/OIP.jfif">OIP.jfif</a></p>
+<p>El sensor de humedad cuenta con dos microsensores calibrados en función de la humedad relativa del área o la zona. Las magnitudes medidas por el sensor de humedad se transforman en una señal eléctrica normalizada, cuya intensidad suele estar comprendida entre 4 y 20 mA. Un material semiconductor es el encargado de determinar con precisión los valores de humedad y temperatura que se corresponden con la señal emitida [2].
+</p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198856337-ddba7fc3-2492-4116-9d02-47bbf5c4afec.PNG"></p>
+
 <h3>2.2 Especificaciones técnicas</h3>
 <ul>
 <li>Voltaje de Operación: 3V - 5.5V DC</li>
@@ -162,13 +165,15 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 </ul>
 <h3>2.4  Ubicación del sensor en el gabinete</h3>
 <p>Como se muestra en la imagen este se usarán dos sensores dentro del gabinete para medir la humedad del aire y la temperatura, debido a que esta medida varia respecto a la ubicación espacial del sistema, razón por la cual se decidió utilizar dos sensores distanciados uno del otro como se muestra en la siguiente imagen.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3246b7e6-001e-45c6-96de-e05ea11edbbe/sensor_aire.png" alt="sensor aire.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856405-b582cc6b-0ed5-42a1-bc7b-ce647be21649.png"></p>
 <h2>2. Sensor de humedad del suelo (LM393):</h2>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/40449606-ee37-4d07-bb96-c5050d39336e/imagen_2022-10-17_173500418.png" alt="imagen_2022-10-17_173500418.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856421-037844ad-86ea-43a5-bfc6-ffa3a1fd3196.png"></p>
 <h3>2.1 ¿Cómo funciona?</h3>
 <p>El sensor se compone de dos partes fundamentales, un comparador lm393 y una sonda con dos conductores que se introduce en la tierra y se comporta como una resistencia variable cuya resistencia varía dependiendo del contenido de humedad del suelo, a mayor humedad en la tierra menor será la resistencia del sensor, esto se explica debido a que la conductividad del sensor aumenta en medida que el medio en más húmedo y al aumentar la conductividad se disminuye la resistencia [3].</p>
 <p>Usando la resistencia del sensor tenemos una salida analógica de la medición y usando un módulo comparador LM393 podemos obtener una salida digital de la humedad, adicionalmente este módulo presenta un potenciómetro variable con el cual se puede regular la sensibilidad de la medición.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e39335d1-fadd-4dda-b0bd-a4b8f1dc8ad4/Soil-Moisture-Sensor-Sensitivity-Adjustment.jpg" alt="Soil-Moisture-Sensor-Sensitivity-Adjustment.jpg"></p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198856453-cf547b45-bc04-4676-8f3f-f97d475343db.jpg"></p>
+
 <h3>2.2 Especificaciones técnicas</h3>
 <ul>
 <li>Voltaje de funcionamiento: 3.3 V a 5 V.</li>
@@ -177,9 +182,10 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <li>Dimensiones: 32 mm x 14 mm x 7 mm.</li>
 </ul>
 <h3>2.3  Ubicación del sensor en el gabinete</h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/66b1c4a3-3ea1-499b-8008-6c5df84a89fd/Sin_ttulo.png" alt="Sin título.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856550-0b93f5dc-b88e-4b94-94eb-58bcd7ac7063.png"></p>
+
 <h2>3. Sensor de nivel de agua (Ultrasonido - HC-SR04):</h2>
-<p><img src="https://www.ardobot.co/pub/media/catalog/product/cache/2641e33458f1ae4a696b47b0da974426/h/y/hy1.jpg" alt="https://www.ardobot.co/pub/media/catalog/product/cache/2641e33458f1ae4a696b47b0da974426/h/y/hy1.jpg"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856534-b0320e19-fef1-44a7-a582-ad4714ba0161.jpg"</p>
 <h3>2.1 ¿Cómo funciona?</h3>
 <p>Su función principal será medir la distancia entre el sensor y el agua permitiendo saber la cantidad de agua contenida en el tanque, así como en los tanques de fertilizante, así como la cantidad de fertilizante que se agrega a este.</p>
 <p>Dimensiones del producto: 60mmx20mmx8mmM393</p>
