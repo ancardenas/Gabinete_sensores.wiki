@@ -74,9 +74,9 @@ Link del drawio: [https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1](
 
 **Diagrama de flujo**
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dd42f9c5-99b1-4e9d-a9b9-c484739213ff/Untitled.png)
+![grup3](https://user-images.githubusercontent.com/43111878/198854988-826444a2-5acf-4f6d-bb17-9f396a110ffa.png)
 
-[https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1](https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1)
+Link del drawio:[https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1](https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1)
 
 En la siguiente sección se presenta información del trabajo desarrollado por cada subgrupo y su aporte al producto final.
 
