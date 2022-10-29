@@ -207,23 +207,28 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <h2>4. Sensor de puerta abierta (Switch Contact):</h2>
 <h3>2.1 ¿Cómo funciona?</h3>
 <p>Su función es responder en el momento que la puerta sea abierta con el fin de poder monitorizar el tiempo que esta, permanece en este estado, y dar los avisos cuando la puerta dure demasiado tiempo abierta.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9b2be3a-f192-4131-b02d-d372f1f7e853/Captura_de_pantalla_2022-10-20_022122.png" alt="Captura de pantalla 2022-10-20 022122.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856664-ca690750-2b30-487b-a14f-15df28a59b8b.png"></p>
+
 <p>Básicamente este periférico es un interruptor controlado eléctricamente que cuando se cierre la puerta permite el flujo de corriente y cerrara el circuito eléctrico.</p>
 <h3>2.4 Ubicación del sensor en el gabinete</h3>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/348f0e53-5852-47a0-b437-b995126b8d02/switch_en_gabinete.png" alt="switch en gabinete.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856677-67b7f416-ca4a-4c58-9bb5-83c69e93293a.png"></p>
+
 <h1>Esquemáticos general en Kicad</h1>
 <p>A continuación se presentan los esquemáticos usados para la placa principal, en la cuál destacan las conexiones de los sensores, el programador y también la comunicación con otros grupos a través de los conectores RJ45.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3835d022-32ab-4074-9650-09487fc24970/esquematico.png" alt="esquematico.PNG"></p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1846b36a-72f0-43e7-aad7-5bead7778bb1/conectores.png" alt="conectores.PNG"></p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2be29df7-53eb-4a18-bd99-0bd9333a6c9d/esp32.png" alt="esp32.PNG"></p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198856735-75bad59c-3f69-468d-9eea-aca00cb258ad.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856739-771eed86-24fb-4e52-92bb-b4ee9cb29885.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856742-cc6ba577-e363-4a13-9454-ef77688e1f3d.png"></p>
 <h1>Fabricación PCB</h1>
 <p>A continuación se presentan la visualización en Kikad de la PCB, desde diferentes perspectivas:</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4303bdcc-361e-4a07-9d26-588a925f73d5/pcb.png" alt="pcb.PNG"></p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1999dadf-f77a-4b0f-a629-836aa90958fb/ruteo.png" alt="ruteo.PNG"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856744-1c7f12c0-e8bd-4bc9-bfb3-ae92420ce414.png"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/198856748-019ba704-58cc-463d-a2a7-4c3dd763830c.png"></p>
 <h1>Normas</h1>
 <p>Teniendo en cuenta las normas internacionales IEC (Comisión electrotécnica internacional) nos tenemos que regir principalmente por las normas IEC 62061 del 2021 (Seguridad funcional de los sistemas de control relacionados con la seguridad), las cuales indican las normas de por de diseño de sistemas eléctricos y electrónicos y su fabricación para poder ser comercializados. Estas normas de dividen en dos grandes partes por una parte son las normas para el diseño en hardware y por otra partes están las normas para el diseño de los software. Debido a que nuestro producto integra un sistema en el cual se utilizan distintos sistemas de hardware, también integra un parte de software para el desarrollo de la aplicación con la que el usuario estará interactuando [5].</p>
 <p>Adicionalmente el proyecto se debe diseñar bajo las normas IEC 61061 del 2017 llamadas “Requisitos de seguridad de los equipos eléctricos de medición, control y uso en laboratorio”. Aunque nuestro proyecto no es esencialmente diseñado para uso en laboratorio, es importante seguir algunos apartados de dicha norma, puesto que capítulos 3 y 4  se indican los estándares a tener en cuenta para el desarrollo de un sistema para uso con escenarios de ambientes variables y relacionados al ambiente en general.</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9851df38-9078-440c-a124-bfd0a059d471/Captura_de_pantalla_2022-10-20_010628.png" alt="Captura de pantalla 2022-10-20 010628.png"></p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198856784-6b445dae-4197-4bb6-9c0e-07a1f12f68ba.png"></p>
+
 <p>Finalmente también nos regimos a la norma IEC 61508 del 2017 llamada “Seguridad funcional de los sistemas eléctricos o electrónicos programables”. La cual indica algunos parámetros de compatibilidad electromagnética y seguridad eléctrica para la producción y desarrollo de sistemas electrónicos programables como el que nosotros proponemos para el gabinete.</p>
 <p>Por otro lado debemos tener en cuenta la norma IEC 60529 la cual indica las protecciones que se deben tener en cuenta para la protección del sistema ante derrame de líquidos, así como otras restricciones necesarias para la protección del sistema en general [5].</p>
 <h1>Pruebas de periféricos (Pendiente - Individual)</h1>
