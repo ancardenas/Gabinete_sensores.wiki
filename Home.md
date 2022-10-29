@@ -88,6 +88,192 @@ Presentación de prezi:
 
 [[Teams](https://www.notion.so/2ee2490e79494423be8359d6bdf6a2ad)](https://www.notion.so/2ee2490e79494423be8359d6bdf6a2ad)
 
+# Grupo de Sensores
+# Introducción
+
+El grupo de sensores ambientales esta encargado del diseño y fabricación de la placa principal (PCB #1), es por tanto que el presente documento muestra una interacción completa con el resto de equipos.  A lo largo del texto se explican con  detalle los diferentes sensores a usar con sus respectivos protocolos de comunicación y especificaciones técnicas y eléctricas.
+
+Adicionalmente se explica en un diagrama de flujo como los diferentes sensores van gobernando el funcionamiento de todo el sistema y como la unidad central de procesamiento a través del tiempo va tomando decisiones con el fin de habilitar o deshabilitar procesos en el resto de las de placas.
+
+# Diagrama flujo
+
+---
+
+En el siguiente diagrama se muestra a detalle el flujo lógico de operaciones e instrucciones que desarrolla en sistema en general. Por medio de distintos colores se representa cada subsistema del gabinete que se describen más claramente en la parte superior izquierda.
+
+Como podemos notar el sistema requiere de un pequeño proceso de configuración e instalación del gabinete previo a su funcionamiento autónomo en el cual debe ubicar la planta, el sensor de humedad de suelo y además ingresar la configuración inicial del ambiente (la información más detallada de este paso se presenta en el manual de usuario), una vez se acaba este proceso lo ideal es que el usuario mantenga la puerta cerrada para que le sistema sea controlable, puesto que como se logra ver en el diagrama una vez se detecte que la puerta está abierta el sistema se detiene mediante una interrupción (a excepción del ciclo lumínico) en la cual solo se le notifica al usuario por medio de la interfaz de usuario que se debe cerrar la puerta para que el sistema funcione normalmente.
+
+Una vez el sistema se asegure de que la puerta está cerrada el sistema continua con su ciclo habitual. Cada 24 horas la cámara hará el reconocimiento visual en el cual obtendrá una serie de datos a partir de los colores y aspecto general de la planta con los cuales se hará un diagnóstico del estado de la planta y con ello se determinará la insuficiencia de algunos minerales y nutrientes que necesite la planta, en caso tal de necesitar dicho nutrientes se enviaran dichas señales al subsistema de riego, el cual tendrá integrado distintos fertilizantes líquidos los cuales se incluirán en el tanque de riego del sistema. Por otro lado el nivel del agua requerido para cada riego se determina a partir del sensor de humedad del suelo el cual enviará información al subsistema de riego para determinar la cantidad de agua por cada riego. Cuando se inicia el proceso de riego este subsistema será retroalimentado con los datos de un sensor ultrasonido que estará midiendo el nivel de agua en el tanque principal de agua.
+
+Por otro lado si ya pasaron las 11:00 horas del día empezara otro pequeño ciclo de cada 30 minutos que estará midiendo constantemente la temperatura y humedad del aire, una vez obtenido estos datos se registran y envían a la interfaz para que el usuario pueda llevar un registro que estas variables, seguido de esto se procede a activar el subsistema de ventilación que estará compuesto por dos ventiladores y una resistencia térmica con las cuales se busca controlar y regular el ambiente teniendo en cuenta la configuración dada por el usuario.
+
+![Diagrama Flujo-Diagrama General.drawio.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/75d6271b-3d7b-4d0d-a9ea-086a00fa9728/Diagrama_Flujo-Diagrama_General.drawio.png)
+
+[https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1](https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1)
+
+A continuación se muestra la ubicación de la placa con su correspondiente caja de protección entre las paredes del gabinete.
+
+![ubicacion de la placa.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a1c805fc-73c9-4187-9687-87440c531731/ubicacion_de_la_placa.png)
+
+[https://www.tinkercad.com/things/cttwaSxydF5-tremendous-elzing/edit?sharecode=U4ZYGnbRZeJ7xzlDoMFKzkQm_rfIW2C9nGhcFig4zmA](https://www.tinkercad.com/things/cttwaSxydF5-tremendous-elzing/edit?sharecode=U4ZYGnbRZeJ7xzlDoMFKzkQm_rfIW2C9nGhcFig4zmA)
+
+Ahora se presenta la caja de protección de la PCB, con las siguientes dimensiones:
+
+100[mm]x100[mm]x22[mm]. (AnchoxLargoxAlto) 
+
+La caja contará con 2 orificios laterales (señalados con el color blanco), el primero de 80[mm]*18[mm] (Alimentación + señales de control a otras placas) y el segundo de  70[mm]*18[mm] (Sensores + Programación).
+
+![caja.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7f7e400a-52fe-40f9-86d7-5f93584738a0/caja.png)
+
+[https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8](https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8)
+
+# System On Chip
+
+---
+
+El siguiente diagrama representa los diferentes periféricos de la SP32 que serán usados para el desarrollo de nuestra solución (el diagrama incluye parcialmente el hardware usado para todo el sistema, puesto que el énfasis del grupo radica inicialmente en el sensado de variables ambientales)
+
+![Desing Diagram.drawio.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/431a3ee9-f3fe-4261-b0b9-80ef3d88d614/Desing_Diagram.drawio.png)
+
+[https://app.diagrams.net/#G1AdPZs84_6RqN8Ow9WrRI5wnvGkqUJpMU](https://app.diagrams.net/#G1AdPZs84_6RqN8Ow9WrRI5wnvGkqUJpMU)
+
+# Tiempos de Activación de Sensores
+
+---
+
+En la siguiente tabla se muestra un diagrama de Gantt en el cual se muestra detalladamente el ciclo del sistema y las actividades que se realizan en cada parte del ciclo, así como su tiempo de muestre incluido entre paréntesis en la descripción de cada actividad).
+
+![timepos.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/63101888-ee26-4047-8e53-40018906fbeb/timepos.png)
+
+# Potencia
+
+Potencia total consumida: 2604 [mW]
+
+En la siguiente tabla se muestra los datos detallados de la potencia requerida para el subsistema.
+
+# Descripción de Sensores
+
+## 1. Sensor de temperatura y humedad (DHT11):
+
+### 2.1 ¿Cómo funciona?
+
+El sensor de humedad cuenta con dos microsensores calibrados en función de la humedad relativa del área o la zona. Las magnitudes medidas por el sensor de humedad se transforman en una señal eléctrica normalizada, cuya intensidad suele estar comprendida entre 4 y 20 mA. Un material semiconductor es el encargado de determinar con precisión los valores de humedad y temperatura que se corresponden con la señal emitida.
+
+[[OIP.jfif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d425157-4b1a-4fe9-a43f-70590229160e/OIP.jfif)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d425157-4b1a-4fe9-a43f-70590229160e/OIP.jfif)
+
+### 2.2 Especificaciones técnicas
+
+- Voltaje de Operación: 3V - 5.5V DC
+- Rango de medición de humedad: De 20 a 90% RH
+- Precisión de medición de humedad: 2% RH
+- Resolución Humedad: 1%RH
+- Tiempo de sensado: 30 Seg
+
+### 2.3  Especificaciones ambientales
+
+- Rango de medición de temperatura: 0°C a 50 °C
+- Precisión de medición de temperatura: <±2 °C
+- Resolución Temperatura: 1°C
+
+### 2.4  Ubicación del sensor en el gabinete
+
+Como se muestra en la imagen este se usarán dos sensores dentro del gabinete para medir la humedad del aire y la temperatura, debido a que esta medida varia respecto a la ubicación espacial del sistema, razón por la cual se decidió utilizar dos sensores distanciados uno del otro como se muestra en la siguiente imagen.
+
+![sensor aire.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3246b7e6-001e-45c6-96de-e05ea11edbbe/sensor_aire.png)
+
+## 2. Sensor de humedad del suelo (LM393):
+
+![imagen_2022-10-17_173500418.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/40449606-ee37-4d07-bb96-c5050d39336e/imagen_2022-10-17_173500418.png)
+
+### 2.1 ¿Cómo funciona?
+
+El sensor se compone de dos partes fundamentales, un comparador lm393 y una sonda con dos conductores que se introduce en la tierra y se comporta como una resistencia variable cuya resistencia varía dependiendo del contenido de humedad del suelo, a mayor humedad en la tierra menor será la resistencia del sensor, esto se explica debido a que la conductividad del sensor aumenta en medida que el medio en más húmedo y al aumentar la conductividad se disminuye la resistencia.
+
+Usando la resistencia del sensor tenemos una salida analógica de la medición y usando un módulo comparador LM393 podemos obtener una salida digital de la humedad, adicionalmente este módulo presenta un potenciómetro variable con el cual se puede regular la sensibilidad de la medición.
+
+![Soil-Moisture-Sensor-Sensitivity-Adjustment.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e39335d1-fadd-4dda-b0bd-a4b8f1dc8ad4/Soil-Moisture-Sensor-Sensitivity-Adjustment.jpg)
+
+### 2.2 Especificaciones técnicas
+
+- Voltaje de funcionamiento: 3.3 V a 5 V.
+- Salida de voltaje: Análoga (0-Vcc) y digital (0, 1).
+- Conexión: 4 pines (Vcc, GND, A0, D0).
+- Dimensiones: 32 mm x 14 mm x 7 mm.
+
+### 2.3  Ubicación del sensor en el gabinete
+
+![Sin título.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/66b1c4a3-3ea1-499b-8008-6c5df84a89fd/Sin_ttulo.png)
+
+## 3. Sensor de nivel de agua (Ultrasonido - HC -SR04):
+
+![https://www.ardobot.co/pub/media/catalog/product/cache/2641e33458f1ae4a696b47b0da974426/h/y/hy1.jpg](https://www.ardobot.co/pub/media/catalog/product/cache/2641e33458f1ae4a696b47b0da974426/h/y/hy1.jpg)
+
+### 2.1 ¿Cómo funciona?
+
+Su función principal será medir la distancia entre el sensor y el agua permitiendo saber la cantidad de agua contenida en el tanque, así como en los tanques de fertilizante, asi como la cantidad de fertilizante que se agrega a este
+Dimensiones del producto: 60mmx20mmx8mmM393
+
+### 2.2 Especificaciones técnicas
+
+- Voltaje de Operación: 5V DC
+- Corriente de reposo: < 2mA
+- Corriente de trabajo: 15mA
+- Rango de medición: 2cm a 450cm
+- Precisión: +- 3mm
+- Ángulo de apertura: 15°
+- Frecuencia de ultrasonido: 40KHz
+- Duración mínima del pulso de disparo TRIG (nivel TTL): 10 μS
+- Duración del pulso ECO de salida (nivel TTL): 100-25000 μS
+- Dimensiones: 45*20*15 mm
+- Tiempo mínimo de espera entre una medida y el inicio de otra 20ms (recomendable 50ms
+
+### 2.3  Ubicación del sensor en el gabinete
+
+![sensor ultrasonido.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cf347d33-dc79-4dfd-8a04-a2e7d3afaa0d/sensor_ultrasonido.png)
+
+## 4. Sensor de puerta abierta (Switch Contact):
+
+### 2.1 ¿Cómo funciona?
+
+Su función es responder en el momento que la puerta sea abierta con el fin de poder monitorizar el tiempo que esta, permanece en este estado, y dar los avisos cuando la puerta dure demasiado tiempo abierta.
+
+![Captura de pantalla 2022-10-20 022122.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b9b2be3a-f192-4131-b02d-d372f1f7e853/Captura_de_pantalla_2022-10-20_022122.png)
+
+Básicamente este periférico es un interruptor controlado eléctricamente que cuando se cierre la puerta permite el flujo de corriente y cerrara el circuito eléctrico.
+
+### 2.4 Ubicación del sensor en el gabinete
+
+![switch en gabinete.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/348f0e53-5852-47a0-b437-b995126b8d02/switch_en_gabinete.png)
+
+# Esquemáticos general en Kicad
+
+![esquematico.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3835d022-32ab-4074-9650-09487fc24970/esquematico.png)
+
+![conectores.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1846b36a-72f0-43e7-aad7-5bead7778bb1/conectores.png)
+
+![esp32.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2be29df7-53eb-4a18-bd99-0bd9333a6c9d/esp32.png)
+
+# Fabricación PCB
+
+![pcb.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4303bdcc-361e-4a07-9d26-588a925f73d5/pcb.png)
+
+![ruteo.PNG](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1999dadf-f77a-4b0f-a629-836aa90958fb/ruteo.png)
+
+# Normas
+
+Teniendo en cuenta las normas internacionales IEC (Comisión electrotécnica internacional) nos tenemos que regir principalmente por las normas IEC 62061 del 2021 (Seguridad funcional de los sistemas de control relacionados con la seguridad), las cuales indican las normas de por de diseño de sistemas eléctricos y electrónicos y su fabricación para poder ser comercializados. Estas normas de dividen en dos grandes partes por una parte son las normas para el diseño en hardware y por otra partes están las normas para el diseño de los software. Debido a que nuestro producto integra un sistema en el cual se utilizan distintos sistemas de hardware, también integra un parte de software para el desarrollo de la aplicación con la que el usuario estará interactuando. 
+
+Adicionalmente el proyecto se debe diseñar bajo las normas IEC 61061 del 2017 llamadas “Requisitos de seguridad de los equipos eléctricos de medición, control y uso en laboratorio”. Aunque nuestro proyecto no es esencialmente diseñado para uso en laboratorio, es importante seguir algunos apartados de dicha norma, puesto que capítulos 3 y 4  se indican los estaderes a tener en cuenta para el desarrollo de un sistema para uso con escenarios de ambientes variables y relacionados al ambiente en general.
+
+![Captura de pantalla 2022-10-20 010628.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9851df38-9078-440c-a124-bfd0a059d471/Captura_de_pantalla_2022-10-20_010628.png)
+
+Finalmente también nos regimos a la norma IEC 61508 del 2017 llamada “Seguridad funcional de los sistemas eléctricos o electrónicos programables”. La cual indica algunos parámetros de compatibilidad electromagnética y seguridad eléctrica para la producción y desarrollo de sistemas electrónicos programables como el que nosotros proponemos para el gabinete.
+
+Por otro lado debemos tener en cuenta la norma IEC 60529 la cual indica las protecciones que se deben tener en cuenta para la protección del sistema ante derrame de líquidos, así como otras restricciones necesarias para la protección del sistema en general. 
+
+# Pruebas (Futuro)
+
+Poner pruebas de las distancias de los cables y demás que vayamos a hacer
 ---
 
 [[Manual de usuario](https://www.notion.so/Manual-de-usuario-3a8f7d40c86f41afb9b18857a9a5306c)](https://www.notion.so/Manual-de-usuario-3a8f7d40c86f41afb9b18857a9a5306c)
