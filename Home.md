@@ -121,8 +121,10 @@ En la siguiente sección se presenta información del trabajo desarrollado por c
 <h1>System On Chip</h1>
 <hr>
 <p>El siguiente diagrama representa los diferentes periféricos de la SP32 que serán usados para el desarrollo de nuestra solución (el diagrama incluye parcialmente el hardware usado para todo el sistema, puesto que el énfasis del grupo radica inicialmente en el sensado de variables ambientales):</p>
-<p><img src="https://s3-us-west-2.amazonaws.com/secure.notion-static.com/431a3ee9-f3fe-4261-b0b9-80ef3d88d614/Desing_Diagram.drawio.png" alt="Desing Diagram.drawio.png"></p>
-<p><a href="https://app.diagrams.net/#G1AdPZs84_6RqN8Ow9WrRI5wnvGkqUJpMU"><a href="https://app.diagrams.net/#G1AdPZs84_6RqN8Ow9WrRI5wnvGkqUJpMU">https://app.diagrams.net/#G1AdPZs84_6RqN8Ow9WrRI5wnvGkqUJpMU</a></a></p>
+
+<p><img src="https://user-images.githubusercontent.com/43111878/198856047-1774955a-19c7-4b92-9e3c-67b1a7a1ba1e.png" alt="flujo.PNG"></p>
+<p><a href="https://app.diagrams.net/#G1AdPZs84_6RqN8Ow9WrRI5wnvGkqUJpMU"> Link del drawio: (Click aquí)</a></p>
+
 <h1>Tiempos de Activación de Sensores</h1>
 <hr>
 <p>En la siguiente tabla se muestra un diagrama de Gantt en el cual se muestra detalladamente el ciclo del sistema y las actividades que se realizan en cada parte del ciclo, así como su tiempo de muestre incluido entre paréntesis en la descripción de cada actividad).</p>
