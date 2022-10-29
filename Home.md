@@ -80,10 +80,7 @@ Link del drawio:[https://app.diagrams.net/#G1zDub-rjTPOlv3me5BuEUyfGaEcH6v8I1](h
 
 En la siguiente sección se presenta información del trabajo desarrollado por cada subgrupo y su aporte al producto final.
 
-Presentación de prezi:
-
-[https://prezi.com/view/4d9pep3KKW4OjUml6vt5/](https://prezi.com/view/4d9pep3KKW4OjUml6vt5/)
-
+## Diagrama de flujo interactivo:[[Diagrama de flujo](https://prezi.com/view/4d9pep3KKW4OjUml6vt5/)]
 ## Manual de usuario: [[Manual de usuario](https://www.notion.so/Manual-de-usuario-3a8f7d40c86f41afb9b18857a9a5306c)]
 ## Otros grupos: [[Teams](https://www.notion.so/2ee2490e79494423be8359d6bdf6a2ad)]
 
