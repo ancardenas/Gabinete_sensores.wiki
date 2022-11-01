@@ -221,8 +221,12 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <p><img src="https://user-images.githubusercontent.com/43111878/198856742-cc6ba577-e363-4a13-9454-ef77688e1f3d.png"></p>
 <h1>Fabricación PCB</h1>
 <p>A continuación se presentan la visualización en Kikad de la PCB, desde diferentes perspectivas:</p>
-<p><img src="https://user-images.githubusercontent.com/43111878/198856744-1c7f12c0-e8bd-4bc9-bfb3-ae92420ce414.png"></p>
-<p><img src="https://user-images.githubusercontent.com/43111878/198856748-019ba704-58cc-463d-a2a7-4c3dd763830c.png"></p>
+<p><img src="https://user-images.githubusercontent.com/42346348/199138326-19277c3c-a823-431e-846e-9e0ac32631ca.PNG"></p>
+<p><img src="https://user-images.githubusercontent.com/42346348/199138375-942d2c7c-02fc-4331-9676-15c9b683a56e.PNG"></p>
+![Captura](https://user-images.githubusercontent.com/42346348/199138326-19277c3c-a823-431e-846e-9e0ac32631ca.PNG)
+![pcb](https://user-images.githubusercontent.com/42346348/199138375-942d2c7c-02fc-4331-9676-15c9b683a56e.PNG)
+
+
 <h1>Normas</h1>
 <p>Teniendo en cuenta las normas internacionales IEC (Comisión electrotécnica internacional) nos tenemos que regir principalmente por las normas IEC 62061 del 2021 (Seguridad funcional de los sistemas de control relacionados con la seguridad), las cuales indican las normas de por de diseño de sistemas eléctricos y electrónicos y su fabricación para poder ser comercializados. Estas normas de dividen en dos grandes partes por una parte son las normas para el diseño en hardware y por otra partes están las normas para el diseño de los software. Debido a que nuestro producto integra un sistema en el cual se utilizan distintos sistemas de hardware, también integra un parte de software para el desarrollo de la aplicación con la que el usuario estará interactuando [5].</p>
 <p>Adicionalmente el proyecto se debe diseñar bajo las normas IEC 61061 del 2017 llamadas “Requisitos de seguridad de los equipos eléctricos de medición, control y uso en laboratorio”. Aunque nuestro proyecto no es esencialmente diseñado para uso en laboratorio, es importante seguir algunos apartados de dicha norma, puesto que capítulos 3 y 4  se indican los estándares a tener en cuenta para el desarrollo de un sistema para uso con escenarios de ambientes variables y relacionados al ambiente en general.</p>
