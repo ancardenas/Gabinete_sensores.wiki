@@ -264,29 +264,66 @@ El Módulo de Reloj RTC de Alta Precisión DS3231 es un reloj I2C de tiempo real
 
 <p>Finalmente también nos regimos a la norma IEC 61508 del 2017 llamada “Seguridad funcional de los sistemas eléctricos o electrónicos programables”. La cual indica algunos parámetros de compatibilidad electromagnética y seguridad eléctrica para la producción y desarrollo de sistemas electrónicos programables como el que nosotros proponemos para el gabinete.</p>
 <p>Por otro lado debemos tener en cuenta la norma IEC 60529 la cual indica las protecciones que se deben tener en cuenta para la protección del sistema ante derrame de líquidos, así como otras restricciones necesarias para la protección del sistema en general [5].</p>
-<h1>Pruebas de periféricos (Pendiente - Individual)</h1>
-<h2>1. Sensor de temperatura y humedad (DHT11):</h2>
-<p><strong>a) Restricciones:</strong></p>
-<p><strong>b) Lectura:</strong></p>
-<p><strong>c) Consideraciones:</strong></p>
-<h2>2. Sensor de humedad del suelo (LM393):</h2>
-<p><strong>a) Restricciones:</strong></p>
-<p><strong>b) Lectura:</strong></p>
-<p><strong>c) Consideraciones:</strong></p>
-<h2>3. Sensor de nivel de agua (Ultrasonido - HC-SR04):</h2>
-<p><strong>a) Restricciones:</strong></p>
-<p><strong>b) Lectura:</strong></p>
-<p><strong>c) Consideraciones:</strong></p>
-<h2>4. Sensor de puerta abierta (Switch Contact):</h2>
-<p><strong>a) Restricciones:</strong></p>
-<p><strong>b) Lectura:</strong></p>
-<p><strong>c) Consideraciones:</strong></p>
-<h2>5. Reloj de tiempo real (RTC - DS3132N):</h2>
-<p><strong>a) Restricciones:</strong></p>
-<p><strong>b) Lectura:</strong></p>
-<p><strong>c) Consideraciones:</strong></p>
+# Pruebas de periféricos (Individual)
 
-<h1>Pruebas del sistema embebido (Pendiente - Grupal)</h1>
+En primer lugar se presenta la caja de protección con los respectivos periféricos, conectados a la placa central que gobierna todo el sistema.
+
+[[Cajatapaba.jpg](https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk)](https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk)
+
+[[Cajadestapada.jpg](https://drive.google.com/file/d/1SSWz19cNSdj2xjTtNkidNO1kxaXuEyaT/view?usp=drivesdk)](https://drive.google.com/file/d/1SSWz19cNSdj2xjTtNkidNO1kxaXuEyaT/view?usp=drivesdk)
+
+[[Indicacionescaja.mp4](https://drive.google.com/file/d/1D-j7vfQlzJEGoFjBjsuVVEq6LQzAr620/view?usp=drivesdk)](https://drive.google.com/file/d/1D-j7vfQlzJEGoFjBjsuVVEq6LQzAr620/view?usp=drivesdk)
+
+## 1. Sensor de temperatura y humedad (DHT11):
+
+[[dht11_funcional.jpg](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)
+
+**a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
+
+**b) Video funcional:** 
+
+[[dht11_funcional.jpg](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)
+
+## 2. Sensor de humedad del suelo (LM393):
+
+[[lm393_funcional.jpg](https://drive.google.com/file/d/1P2nrcLgKksMCyiOvES187R3fP8P-drMN/view?usp=drivesdk)](https://drive.google.com/file/d/1P2nrcLgKksMCyiOvES187R3fP8P-drMN/view?usp=drivesdk)
+
+**a) Observaciones:**
+
+Una de las principales restricciones que presenta el sensor esta relacionada con la profundidad en la que se situé el sensor, es por ello que para que el sensor funcione correctamente se debe enterrar a una profundidad de más de 5 cm sobre el nivel del suelo de la matera. Adicionalmente es importante mencionar que se deben enterrar los dos resistores del sensor en la tierra.
+
+Por otro lado no es posible usar un cable demasiado largo, ya que el sensor ya tiene un cable integrado al comparador del sensor de una distancia de poco menos de un metro, por lo tanto si para la comunicación con la placa se adiciona un cable de la misma distancia o más, entonces podrían existir problemas de comunicación.
+
+**b) Video funcional:**
+
+[[lm393-funcional.mp4](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)
+
+## 3. Sensor de nivel de agua (Ultrasonido - HC-SR04):
+
+[[hcr04_funcional.jpg](https://drive.google.com/file/d/1dm_UEYX5cK4kj2eOKKFUKvUE-OqVYtG6/view?usp=drivesdk)](https://drive.google.com/file/d/1dm_UEYX5cK4kj2eOKKFUKvUE-OqVYtG6/view?usp=drivesdk)
+
+**a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
+
+**b) Video funcional:**
+
+[[hcr04-funcional.mp4](https://drive.google.com/file/d/1zSpS6L6b_tnvbVtZnJCiDoPOOsiCNirM/view?usp=drivesdk)](https://drive.google.com/file/d/1zSpS6L6b_tnvbVtZnJCiDoPOOsiCNirM/view?usp=drivesdk)
+
+## 4. Sensor de puerta abierta (Switch Contact): :
+
+**Observaciones:** Este sensor no se tuvo en cuenta en la entrega final por cambios en el diseño físico del producto.
+
+## 5. Reloj de tiempo real (RTC DS3132N):
+
+[[foto_rtc.jpg](https://drive.google.com/file/d/13mdTZFAnXJMP11k4ztVzOetBfgwNaavj/view?usp=drivesdk)](https://drive.google.com/file/d/13mdTZFAnXJMP11k4ztVzOetBfgwNaavj/view?usp=drivesdk)
+
+**a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
+
+**b) Video funcional:** 
+
+[[RTC_funcional.mp4](https://drive.google.com/file/d/1bgBmHDsXLEGIYYlAadBKLvL5IovVHphf/view?usp=drivesdk)](https://drive.google.com/file/d/1bgBmHDsXLEGIYYlAadBKLvL5IovVHphf/view?usp=drivesdk)
+
+<h1>Pruebas del sistema embebido (Integración)</h1>
+(Pendiente)
 <h1>Referencias</h1>
 <p>[1] ESPRESSIF, &quot;ESP32-WROOM-32&quot;. [Online] Disponible: <a href="https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf"><a href="https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf">https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf</a></a></p>
 <p>[2] OSEPP Electronics, &quot;DHT11&quot;. [Online] Disponible: <a href="https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf"><a href="https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf">https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf</a></a></p>
