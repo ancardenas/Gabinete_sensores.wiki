@@ -136,7 +136,7 @@ En la siguiente sección se presenta información del trabajo desarrollado por c
 <p>La caja contará con 2 orificios laterales (señalados con el color blanco), el primero de 80[mm]*18[mm] (Alimentación + señales de control a otras placas) y el segundo de  70[mm]*18[mm] (Sensores + Programación).</p>
 
 
-<p><img src="https://user-images.githubusercontent.com/43111878/204839791-e0148238-4a58-47cb-b3a2-e33db2546fc0.png" alt="flujo.PNG"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/204840411-9ed0c9f8-0b35-4f57-9f4c-47a43c52aae4.png" alt="flujo.PNG"></p>
 <p><img src="https://user-images.githubusercontent.com/43111878/204839997-7c466b7d-472f-482f-8c13-b1cf45a6bebc.png" alt="flujo.PNG"></p>
 <p><a href="https://www.tinkercad.com/things/9OYOvPRxmuu-grand-lappi/edit?sharecode=AvIzJ8wpMZNgX7FEJ70_fcVpYY7IL9QEZONVrfTU7A8"> Link del tinkerkad: (Click aquí)</a></p>
 
