@@ -238,11 +238,10 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <h2>5. Reloj de tiempo real (RTC - DS3132N):</h2>
 <h3>5.1 ¿Cómo funciona?</h3>
 El Módulo de Reloj RTC de Alta Precisión DS3231 es un reloj I2C de tiempo real (RTC) extremadamente preciso y de bajo costo con un oscilador de cristal integrado de temperatura compensada (TCXO) y cristal. El dispositivo incorpora una entrada de batería y mantiene la hora exacta cuando se interrumpe la alimentación principal al dispositivo. La integración del resonador de cristal mejora la precisión a largo plazo del dispositivo y reduce el recuento de piezas en una línea de fabricación. El RTC mantiene información de segundos, minutos, horas, días, fechas, meses y años. 
-![rtc](https://user-images.githubusercontent.com/43111878/204837345-aad9ccef-6e17-41c1-b1de-e1d2ee9413cb.PNG)
 
+<p><img src="https://user-images.githubusercontent.com/43111878/204837345-aad9ccef-6e17-41c1-b1de-e1d2ee9413cb.PNG"></p>
 <h3>5.2 Ubicación del sensor en el gabinete</h3>
-![ubicacion de reloj](https://user-images.githubusercontent.com/43111878/204837386-d0f95203-306e-400b-8c56-060f773782af.PNG)
-
+<p><img src="https://user-images.githubusercontent.com/43111878/204837386-d0f95203-306e-400b-8c56-060f773782af.PNG"></p>
 <h1>Esquemáticos general en Kicad</h1>
 <p>A continuación se presentan los esquemáticos usados para la placa principal, en la cuál destacan las conexiones de los sensores, el programadoación con otros grupos a través de los conectores RJ45.</p>
 
