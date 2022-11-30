@@ -286,7 +286,8 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <p>[6] Calt-sensor, “What is Soil Humidity Sensor | How does it work?”. [Online] Disponible:</p>
 <p><a href="https://caltsensor.com/what-is-soil-humidity-sensor-how-does-it-work/"><a href="https://caltsensor.com/what-is-soil-humidity-sensor-how-does-it-work/">https://caltsensor.com/what-is-soil-humidity-sensor-how-does-it-work/</a></a></p>
 <p>[7]  DALLAS [Dallas Semiconductor], “DS3132N”. [Online] Disponible:</p>
-<p><a href="https://pdf1.alldatasheet.es/datasheet-pdf/view/112132/DALLAS/DS3231.html"></a></p>
+<p><a href="https://pdf1.alldatasheet.es/datasheet-pdf/view/112132/DALLAS/DS3231.html">https://pdf1.alldatasheet.es/datasheet-pdf/view/112132/DALLAS/DS3231.html</a></p>
+
 <!--EndFragment-->
 </body>
 </html>
