@@ -42,16 +42,16 @@ El prototipo del montaje real del gabinete será construido principalmente con t
 Link: https://www.tinkercad.com/things/6LdH1dYGvoj-smashing-kieran/edit?sharecode=nSovXMU90_n3xCjWqnNu4kP3t_8Dn3nVBmQDefa91Ts
 ## Construcción del gabinete Físico
 
-El diseño de la estructura del gabinete físico se desarrollo en base a las simulaciones en thinkercad que se realizaron previamente pensando en el tamaño de las cajas en donde estarán las placas de cada uno de los subsistemas de proyecto. Adicionalmente se tuvo muy en cuenta la ubicación teniendo en cuenta la función que tendrá cada modulo y periférico.
+El diseño de la estructura del gabinete físico se desarrollo en base a las simulaciones en thinkercad que se realizaron previamente pensando en el tamaño de las cajas en donde estarán las placas de cada uno de los subsistemas de proyecto. Adicionalmente se tuvo muy en cuenta la ubicación teniendo en cuenta la función que tendrá cada módulo y periférico.
 
 En primer lugar la cámara debe estar ubicada a la altura de la s hojas de la planta para así hacer un buen reconocimiento y posteriormente el diagnostico de la planta adecuado. En segundo lugar se debe tener en cuenta que el gabinete eléctrico y el tanque de agua que debe ser mucho más alto que la altura de la matera.  Por último se ubicaron las placas teniendo en cuenta las longitudes de los cables y protocolos de comunicación para evitar ruido o fallos en la comunicación entre placas.
 
-![imagen_2022-11-27_123637821.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/daa61cd4-2125-4247-a4c2-6dc238950b5e/imagen_2022-11-27_123637821.png)
+![imagen_2022-11-27_123729429](https://user-images.githubusercontent.com/43111878/204816226-397c4b67-b4f4-4295-a6f6-2a8a1596f2ac.png)
 
-![imagen_2022-11-27_123729429.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b427bdb8-7c23-4372-8313-d55b9755b288/imagen_2022-11-27_123729429.png)
+![imagen_2022-11-27_123637821](https://user-images.githubusercontent.com/43111878/204816586-db7a8fc1-a524-41fe-a5e0-9a660b5d0ec6.png)
+
 
 La construcción física se realizo usando tubos de PVC de media pulgada y distintas conexiones para los tubos, adicionalmente se implemento una cubierta de una tela especial de dos capas para el aislamiento térmico y de luminosidad y así poder controlar mejor las variables ambientales.
-
 ## Requerimientos Funcionales
 
 El sistema debe ser capaz como mínimo de satisfacer los siguientes requisitos funcionales:
