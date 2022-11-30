@@ -273,7 +273,8 @@ En primer lugar se presenta la caja de protección con los respectivos periféri
 
 
 ## 1. Sensor de temperatura y humedad (DHT11):
-<p><img src="https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/204862205-ad5ff1a5-014e-4bae-bb1a-d095a4322318.jpg"></p>
+
 
 **a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
 
@@ -282,7 +283,8 @@ En primer lugar se presenta la caja de protección con los respectivos periféri
 [[dht11_funcional.jpg](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)
 
 ## 2. Sensor de humedad del suelo (LM393):
-<p><img src="https://drive.google.com/file/d/1P2nrcLgKksMCyiOvES187R3fP8P-drMN/view?usp=drivesdk"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/204862319-73c1b449-c1f6-4c62-9b83-68988f3b0642.jpg"></p>
+
 
 **a) Observaciones:**
 
@@ -295,7 +297,8 @@ Por otro lado no es posible usar un cable demasiado largo, ya que el sensor ya t
 [[lm393-funcional.mp4](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)
 
 ## 3. Sensor de nivel de agua (Ultrasonido - HC-SR04):
-<p><img src="https://drive.google.com/file/d/1dm_UEYX5cK4kj2eOKKFUKvUE-OqVYtG6/view?usp=drivesdk"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/204862404-b4be17bc-38ca-42b0-9d78-6fbfa7c8b5a1.jpg"></p>
+
 
 **a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
 
@@ -308,7 +311,8 @@ Por otro lado no es posible usar un cable demasiado largo, ya que el sensor ya t
 **Observaciones:** Este sensor no se tuvo en cuenta en la entrega final por cambios en el diseño físico del producto.
 
 ## 5. Reloj de tiempo real (RTC DS3132N):
-<p><img src="https://drive.google.com/file/d/13mdTZFAnXJMP11k4ztVzOetBfgwNaavj/view?usp=drivesdk"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/204862488-dbf16f14-9b1f-4a8a-9cee-293bd4117601.jpg"></p>
+
 
 **a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
 
