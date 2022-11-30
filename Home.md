@@ -164,13 +164,13 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 
 <h1>Descripción de Sensores</h1>
 <h2>1. Sensor de temperatura y humedad (DHT11):</h2>
-<h3>2.1 ¿Cómo funciona?</h3>
+<h3>1.1 ¿Cómo funciona?</h3>
 <p>El sensor de humedad cuenta con dos microsensores calibrados en función de la humedad relativa del área o la zona. Las magnitudes medidas por el sensor de humedad se transforman en una señal eléctrica normalizada, cuya intensidad suele estar comprendida entre 4 y 20 mA. Un material semiconductor es el encargado de determinar con precisión los valores de humedad y temperatura que se corresponden con la señal emitida [2].
 </p>
 
 <p><img src="https://user-images.githubusercontent.com/43111878/198856337-ddba7fc3-2492-4116-9d02-47bbf5c4afec.PNG"></p>
 
-<h3>2.2 Especificaciones técnicas</h3>
+<h3>1.2 Especificaciones técnicas</h3>
 <ul>
 <li>Voltaje de Operación: 3V - 5.5V DC</li>
 <li>Rango de medición de humedad: De 20 a 90% RH</li>
@@ -178,13 +178,13 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <li>Resolución Humedad: 1%RH</li>
 <li>Tiempo de sensado: 30 seg</li>
 </ul>
-<h3>2.3  Especificaciones ambientales</h3>
+<h3>1.3  Especificaciones ambientales</h3>
 <ul>
 <li>Rango de medición de temperatura: 0°C a 50 °C</li>
 <li>Precisión de medición de temperatura: &lt;±2 °C</li>
 <li>Resolución Temperatura: 1°C</li>
 </ul>
-<h3>2.4  Ubicación del sensor en el gabinete</h3>
+<h3>1.4  Ubicación del sensor en el gabinete</h3>
 <p>Como se muestra en la imagen este se usarán dos sensores dentro del gabinete para medir la humedad del aire y la temperatura, debido a que esta medida varia respecto a la ubicación espacial del sistema, razón por la cual se decidió utilizar dos sensores distanciados uno del otro como se muestra en la siguiente imagen.</p>
 <p><img src="https://user-images.githubusercontent.com/43111878/198856405-b582cc6b-0ed5-42a1-bc7b-ce647be21649.png"></p>
 <h2>2. Sensor de humedad del suelo (LM393):</h2>
@@ -206,10 +206,10 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <p><img src="https://user-images.githubusercontent.com/43111878/198856613-24b83034-1963-4572-ba6e-e39bce7bd7f8.png"></p>
 <h2>3. Sensor de nivel de agua (Ultrasonido - HC-SR04):</h2>
 <p><img src="https://user-images.githubusercontent.com/43111878/198856534-b0320e19-fef1-44a7-a582-ad4714ba0161.jpg"</p>
-<h3>2.1 ¿Cómo funciona?</h3>
+<h3>3.1 ¿Cómo funciona?</h3>
 <p>Su función principal será medir la distancia entre el sensor y el agua permitiendo saber la cantidad de agua contenida en el tanque, así como en los tanques de fertilizante, así como la cantidad de fertilizante que se agrega a este.</p>
 <p>Dimensiones del producto: 60mmx20mmx8mmM393</p>
-<h3>2.2 Especificaciones técnicas</h3>
+<h3>3.2 Especificaciones técnicas</h3>
 <ul>
 <li>Voltaje de Operación: 5V DC</li>
 <li>Corriente de reposo: &lt; 2mA</li>
@@ -223,15 +223,15 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <li>Dimensiones: 45<em>20</em>15 mm</li>
 <li>Tiempo mínimo de espera entre una medida y el inicio de otra 20ms (recomendable 50ms) [4]</li>
 </ul>
-<h3>2.3  Ubicación del sensor en el gabinete</h3>
+<h3>3.3  Ubicación del sensor en el gabinete</h3>
 <p><img src="https://user-images.githubusercontent.com/43111878/198856550-0b93f5dc-b88e-4b94-94eb-58bcd7ac7063.png"></p>
 <h2>4. Sensor de puerta abierta (Switch Contact):</h2>
-<h3>2.1 ¿Cómo funciona?</h3>
+<h3>4.1 ¿Cómo funciona?</h3>
 <p>Su función es responder en el momento que la puerta sea abierta con el fin de poder monitorizar el tiempo que esta, permanece en este estado, y dar los avisos cuando la puerta dure demasiado tiempo abierta.</p>
 <p><img src="https://user-images.githubusercontent.com/43111878/198856664-ca690750-2b30-487b-a14f-15df28a59b8b.png"></p>
 
 <p>Básicamente este periférico es un interruptor controlado eléctricamente que cuando se cierre la puerta permite el flujo de corriente y cerrara el circuito eléctrico.</p>
-<h3>2.4 Ubicación del sensor en el gabinete</h3>
+<h3>4.2 Ubicación del sensor en el gabinete</h3>
 <p><img src="https://user-images.githubusercontent.com/43111878/198856677-67b7f416-ca4a-4c58-9bb5-83c69e93293a.png"></p>
 
 <h1>Esquemáticos general en Kicad</h1>
@@ -285,6 +285,8 @@ ESP (WROOM-32) | 650 | 3.3 | 2145
 <p><a href="https://www.gt-engineering.it/en/en-iec-standards/iec-62061-functional-safety-of-machineries469677178"><a href="https://www.gt-engineering.it/en/en-iec-standards/iec-62061-functional-safety-of-machineries469677178">https://www.gt-engineering.it/en/en-iec-standards/iec-62061-functional-safety-of-machineries469677178</a></a></p>
 <p>[6] Calt-sensor, “What is Soil Humidity Sensor | How does it work?”. [Online] Disponible:</p>
 <p><a href="https://caltsensor.com/what-is-soil-humidity-sensor-how-does-it-work/"><a href="https://caltsensor.com/what-is-soil-humidity-sensor-how-does-it-work/">https://caltsensor.com/what-is-soil-humidity-sensor-how-does-it-work/</a></a></p>
+<p>[7]  DALLAS [Dallas Semiconductor], “DS3132N”. [Online] Disponible:</p>
+<p><a href="https://pdf1.alldatasheet.es/datasheet-pdf/view/112132/DALLAS/DS3231.html"></a></p>
 <!--EndFragment-->
 </body>
 </html>
