@@ -269,17 +269,11 @@ El Módulo de Reloj RTC de Alta Precisión DS3231 es un reloj I2C de tiempo real
 En primer lugar se presenta la caja de protección con los respectivos periféricos, conectados a la placa central que gobierna todo el sistema.
 <p><img src="https://user-images.githubusercontent.com/43111878/204860371-eb4251ed-23b9-4ad9-86f3-4a5b06d7acfe.jpg"></p>
 <p><img src="https://user-images.githubusercontent.com/43111878/204860381-ac2d3285-450b-4931-8b66-c14c9ff71bcd.jpg"></p>
-<p><img src=""></p>
-
-https://user-images.githubusercontent.com/43111878/204860324-fbad5b53-b147-447a-b64c-335ca8eaf0cd.mp4
-
-
-
+[[Indicacionescaja.mp4](https://drive.google.com/file/d/1D-j7vfQlzJEGoFjBjsuVVEq6LQzAr620/view?usp=drivesdk)](https://drive.google.com/file/d/1D-j7vfQlzJEGoFjBjsuVVEq6LQzAr620/view?usp=drivesdk)
 
 
 ## 1. Sensor de temperatura y humedad (DHT11):
-
-[[dht11_funcional.jpg](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)
+<p><img src="https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk"></p>
 
 **a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
 
@@ -288,8 +282,7 @@ https://user-images.githubusercontent.com/43111878/204860324-fbad5b53-b147-447a-
 [[dht11_funcional.jpg](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)
 
 ## 2. Sensor de humedad del suelo (LM393):
-
-[[lm393_funcional.jpg](https://drive.google.com/file/d/1P2nrcLgKksMCyiOvES187R3fP8P-drMN/view?usp=drivesdk)](https://drive.google.com/file/d/1P2nrcLgKksMCyiOvES187R3fP8P-drMN/view?usp=drivesdk)
+<p><img src="https://drive.google.com/file/d/1P2nrcLgKksMCyiOvES187R3fP8P-drMN/view?usp=drivesdk"></p>
 
 **a) Observaciones:**
 
@@ -302,8 +295,7 @@ Por otro lado no es posible usar un cable demasiado largo, ya que el sensor ya t
 [[lm393-funcional.mp4](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)
 
 ## 3. Sensor de nivel de agua (Ultrasonido - HC-SR04):
-
-[[hcr04_funcional.jpg](https://drive.google.com/file/d/1dm_UEYX5cK4kj2eOKKFUKvUE-OqVYtG6/view?usp=drivesdk)](https://drive.google.com/file/d/1dm_UEYX5cK4kj2eOKKFUKvUE-OqVYtG6/view?usp=drivesdk)
+<p><img src="https://drive.google.com/file/d/1dm_UEYX5cK4kj2eOKKFUKvUE-OqVYtG6/view?usp=drivesdk"></p>
 
 **a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
 
@@ -316,8 +308,7 @@ Por otro lado no es posible usar un cable demasiado largo, ya que el sensor ya t
 **Observaciones:** Este sensor no se tuvo en cuenta en la entrega final por cambios en el diseño físico del producto.
 
 ## 5. Reloj de tiempo real (RTC DS3132N):
-
-[[foto_rtc.jpg](https://drive.google.com/file/d/13mdTZFAnXJMP11k4ztVzOetBfgwNaavj/view?usp=drivesdk)](https://drive.google.com/file/d/13mdTZFAnXJMP11k4ztVzOetBfgwNaavj/view?usp=drivesdk)
+<p><img src="https://drive.google.com/file/d/13mdTZFAnXJMP11k4ztVzOetBfgwNaavj/view?usp=drivesdk"></p>
 
 **a) Observaciones:** Ninguna, todo es acorde a sus especificaciones técnicas.
 
