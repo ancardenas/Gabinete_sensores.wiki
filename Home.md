@@ -267,12 +267,15 @@ El Módulo de Reloj RTC de Alta Precisión DS3231 es un reloj I2C de tiempo real
 
 <h1>Pruebas de periféricos (Individual)</h1>
 En primer lugar se presenta la caja de protección con los respectivos periféricos, conectados a la placa central que gobierna todo el sistema.
-<p><img src="https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk"></p>
-[[Cajatapaba.jpg](https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk)](https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk)
+<p><img src="https://user-images.githubusercontent.com/43111878/204860371-eb4251ed-23b9-4ad9-86f3-4a5b06d7acfe.jpg"></p>
+<p><img src="https://user-images.githubusercontent.com/43111878/204860381-ac2d3285-450b-4931-8b66-c14c9ff71bcd.jpg"></p>
+<p><img src=""></p>
 
-[[Cajadestapada.jpg](https://drive.google.com/file/d/1SSWz19cNSdj2xjTtNkidNO1kxaXuEyaT/view?usp=drivesdk)](https://drive.google.com/file/d/1SSWz19cNSdj2xjTtNkidNO1kxaXuEyaT/view?usp=drivesdk)
+https://user-images.githubusercontent.com/43111878/204860324-fbad5b53-b147-447a-b64c-335ca8eaf0cd.mp4
 
-[[Indicacionescaja.mp4](https://drive.google.com/file/d/1D-j7vfQlzJEGoFjBjsuVVEq6LQzAr620/view?usp=drivesdk)](https://drive.google.com/file/d/1D-j7vfQlzJEGoFjBjsuVVEq6LQzAr620/view?usp=drivesdk)
+
+
+
 
 ## 1. Sensor de temperatura y humedad (DHT11):
 
