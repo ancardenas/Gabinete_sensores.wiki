@@ -281,6 +281,11 @@ El Módulo de Reloj RTC de Alta Precisión DS3231 es un reloj I2C de tiempo real
 <p><strong>a) Restricciones:</strong></p>
 <p><strong>b) Lectura:</strong></p>
 <p><strong>c) Consideraciones:</strong></p>
+<h2>5. Reloj de tiempo real (RTC - DS3132N):</h2>
+<p><strong>a) Restricciones:</strong></p>
+<p><strong>b) Lectura:</strong></p>
+<p><strong>c) Consideraciones:</strong></p>
+
 <h1>Pruebas del sistema embebido (Pendiente - Grupal)</h1>
 <h1>Referencias</h1>
 <p>[1] ESPRESSIF, &quot;ESP32-WROOM-32&quot;. [Online] Disponible: <a href="https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf"><a href="https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf">https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf</a></a></p>
