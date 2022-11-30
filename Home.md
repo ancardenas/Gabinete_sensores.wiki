@@ -264,10 +264,10 @@ El Módulo de Reloj RTC de Alta Precisión DS3231 es un reloj I2C de tiempo real
 
 <p>Finalmente también nos regimos a la norma IEC 61508 del 2017 llamada “Seguridad funcional de los sistemas eléctricos o electrónicos programables”. La cual indica algunos parámetros de compatibilidad electromagnética y seguridad eléctrica para la producción y desarrollo de sistemas electrónicos programables como el que nosotros proponemos para el gabinete.</p>
 <p>Por otro lado debemos tener en cuenta la norma IEC 60529 la cual indica las protecciones que se deben tener en cuenta para la protección del sistema ante derrame de líquidos, así como otras restricciones necesarias para la protección del sistema en general [5].</p>
-# Pruebas de periféricos (Individual)
 
+<h1>Pruebas de periféricos (Individual)</h1>
 En primer lugar se presenta la caja de protección con los respectivos periféricos, conectados a la placa central que gobierna todo el sistema.
-
+<p><img src="https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk"></p>
 [[Cajatapaba.jpg](https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk)](https://drive.google.com/file/d/1q4rxWp37u4uDGUceFN91NJvwbao0Dh-w/view?usp=drivesdk)
 
 [[Cajadestapada.jpg](https://drive.google.com/file/d/1SSWz19cNSdj2xjTtNkidNO1kxaXuEyaT/view?usp=drivesdk)](https://drive.google.com/file/d/1SSWz19cNSdj2xjTtNkidNO1kxaXuEyaT/view?usp=drivesdk)
