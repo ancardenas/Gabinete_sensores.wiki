@@ -294,7 +294,7 @@ Por otro lado no es posible usar un cable demasiado largo, ya que el sensor ya t
 
 **b) Video funcional:**
 
-[[lm393-funcional.mp4](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)](https://drive.google.com/file/d/1w4HcvV_jL2EYtVZPL6WXa3SaeqhN1oiQ/view?usp=drivesdk)
+[[lm393-funcional.mp4](https://drive.google.com/file/d/1ZxXbeSmnAfXjAxfQBz8AhBy8qpQcuzj_/view?usp=sharing)
 
 ## 3. Sensor de nivel de agua (Ultrasonido - HC-SR04):
 <p><img src="https://user-images.githubusercontent.com/43111878/204862404-b4be17bc-38ca-42b0-9d78-6fbfa7c8b5a1.jpg"></p>
