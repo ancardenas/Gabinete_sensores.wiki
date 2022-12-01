@@ -280,7 +280,8 @@ En primer lugar se presenta la caja de protección con los respectivos periféri
 
 **b) Video funcional:** 
 
-[[dht11_funcional.jpg](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)](https://drive.google.com/file/d/1-64JaKp14EEVj9fA03WH21DRTwFrvBwe/view?usp=drivesdk)
+[[dht11_funcional.mp4](https://drive.google.com/file/d/1ZxXbeSmnAfXjAxfQBz8AhBy8qpQcuzj_/view?usp=sharing)
+
 
 ## 2. Sensor de humedad del suelo (LM393):
 <p><img src="https://user-images.githubusercontent.com/43111878/204862319-73c1b449-c1f6-4c62-9b83-68988f3b0642.jpg"></p>
